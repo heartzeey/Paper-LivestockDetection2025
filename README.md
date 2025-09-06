@@ -1,0 +1,2 @@
+# Paper-LivestockDetection2025
+
